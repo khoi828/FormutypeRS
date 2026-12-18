@@ -131,7 +131,7 @@ FormuType checks for updates asynchronously on startup (or via `Help → Check f
 ```json
 {
   "version": "7.5.0",
-  "download_url": "https://github.com/your-org/formutype/releases/latest",
+  "download_url": "https://github.com/khoi828/FormutypeRS/releases/latest",
   "notes": "Release notes shown in the update confirmation dialog."
 }
 ```
