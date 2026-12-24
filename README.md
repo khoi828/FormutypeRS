@@ -1,5 +1,3 @@
-# FormutypeRS
-Offline mathematical typesetting toolkit-Rust
 <div align="center">
   <img src="assets/formutype_icon.png" alt="FormuType Logo" width="84" height="84" />
   <h1>FormuType</h1>
@@ -17,6 +15,14 @@ Offline mathematical typesetting toolkit-Rust
 <p align="center">
   <img src="assets/screenshot_main.png" alt="FormuType 7.4.0 Main WYSIWYG Editor" width="100%" />
 </p>
+
+---
+
+## Releases
+
+Latest prebuilt Windows binaries are published on [GitHub Releases](https://github.com/khoi828/FormuTypeRS/releases):
+
+- **v7.4.0 (Latest)**: 6-row MathType 7 UI with graphical SVG template palettes, two-way MS Word & PowerPoint COM/OLE round-trip editing, interactive ruler tab stops, true vector SVG & EPS export, offline SymPy CAS (algebra, calculus, matrices, 2D plots), and background auto-update notifications.
 
 ---
 
@@ -131,8 +137,14 @@ FormuType checks for updates asynchronously on startup (or via `Help → Check f
 ```json
 {
   "version": "7.5.0",
-  "download_url": "https://github.com/khoi828/FormutypeRS/releases/latest",
+  "download_url": "https://github.com/your-org/formutype/releases/latest",
   "notes": "Release notes shown in the update confirmation dialog."
 }
 ```
 
+---
+
+## Credits & Collaboration
+
+- **Developer:** Cao Minh Khôi
+- Special thanks to **Nguyễn Thị Minh Hòa** for collaborating on the software logo design.
